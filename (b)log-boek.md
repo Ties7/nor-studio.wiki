@@ -10,7 +10,7 @@ https://codepen.io/TiesBeeftink/pen/QwGNLZy
 deze nieuwe css functie geeft automatisch de kleur voor tekst op basis van de achtergrond kleur.
 Dit is zonder javascript of handmatige wcag berekeningen. Goed contrast is daardoor nog meer een standaard.
 
---
+---
 
 https://codepen.io/TiesBeeftink/pen/raWVyWL
 De nieuwe reading-order property maakt het mogelijk om de visuele volgorde aan te passen zonder de tabvolgorde te veranderen. Hiervoor kon het ook maar dat zorgde voor accessibility problemen.
@@ -26,3 +26,10 @@ Ik denk dat misschien niet per se claude design een grote verandering gaat breng
 
 Ik blijf zelf voor nu gewoon figma gebruiken om zelf designs te maken, omdat het creatieve gedeelte ik juist heel leuk vind en claude design dat weghaald.
 Voor de industrie is het positief en negatief, mensen die nu volledig zitten op design kunnen minder klanten gaan krijgen, maar er zal altijd vraag zijn naar menselijke creativiteit.
+
+---
+
+https://www.justacademy.co/blog-detail/figma-ai-features-2026-auto-layout-variables-dev-mode-complete-guide
+Figma heeft nu een ai accessibility checker. Die checkt niet alleen op kleurcontrast maar ook op target groottes, leesvolgorde voor screenreaders en meer. Er wordt in het canvas feedback gegeven met uitleg welke regel wordt overtreden en hoe je die oplost.
+
+Dit is heel handig omdat je dus nog een stadium eerder kan testen op toegankelijkheid. Ik moet ook zeggen dat ik in de design fase niet heel veel nadenk over toegankelijkheid dan alleen kleurcontrast. Dit zou dus een goede toevoeging kunnen zijn om voordat je gaat bouwen je design te testen.
